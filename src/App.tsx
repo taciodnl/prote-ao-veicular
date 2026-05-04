@@ -589,7 +589,7 @@ export default function App() {
               </div>
 
               <a 
-                href="https://w.app/exnnup"
+                href="https://wa.me/6697189257"
                 target="_blank"
                 rel="noopener noreferrer"
                 className="inline-flex bg-brand-green hover:bg-brand-green-hover text-white px-10 py-5 rounded-2xl text-lg font-bold shadow-2xl shadow-brand-green/30 transition-all transform hover:-translate-y-1 items-center gap-3"
